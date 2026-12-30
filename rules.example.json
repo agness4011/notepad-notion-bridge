@@ -1,0 +1,9 @@
+{
+  "categories": {
+    "project": ["feature backlog", "release checklist"],
+    "knowledge": ["documentation notes", "learning log"]
+  },
+  "projects": {
+    "Example Project": ["example project", "sample project"]
+  }
+}
