@@ -1,5 +1,11 @@
 # Notepad–Notion Bridge
 
+> 급하게 기록할 때는 Notion보다 메모장을 먼저 열게 되지 않나요?
+>
+> 정신없이 쌓아둔 메모를 나중에 하나씩 Notion으로 옮기고 분류하는 일은 생각보다 번거롭습니다.
+>
+> **이제 단축키 하나로, 기록하는 습관은 그대로 유지하면서 메모를 체계적으로 정리해 보세요.**
+
 **From a quick Windows Notepad scratch note to an organized Notion inbox, with one keyboard shortcut.**
 
 [한국어 문서](README.ko.md) · [Security](SECURITY.md) · [License](LICENSE)
